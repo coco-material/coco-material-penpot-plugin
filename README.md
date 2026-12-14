@@ -15,6 +15,6 @@ https://coco-material-penpot-plugin.pages.dev/manifest.json
 
 ## Contributions, feedback and support
 
-Please open an [issue](https://github.com/bameda/coco-material-penpot-plugin/issues) either to provide feedback or to share a bug.
+Please open an [issue](https://github.com/coco-material/coco-material-penpot-plugin/issues) either to provide feedback or to share a bug.
 
-Contributions all welcome too, plase open a [pull request](https://github.com/bameda/coco-material-penpot-plugin/pulls) in the repository.
+Contributions are welcome too, please open a [pull request](https://github.com/coco-material/coco-material-penpot-plugin/pulls) in the repository.
