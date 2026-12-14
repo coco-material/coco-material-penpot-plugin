@@ -1,5 +1,5 @@
 {
-  "name": "coco-materail-penpot-plugin",
+  "name": "coco-material-penpot-plugin",
   "version": "0.1.0",
   "private": true,
   "type": "module",
@@ -13,8 +13,8 @@
     "format": "prettier --write src/"
   },
   "dependencies": {
-    "@penpot/plugin-styles": "^0.8.0",
-    "@penpot/plugin-types": "^1.0.0",
+    "@penpot/plugin-styles": "^1.7.0",
+    "@penpot/plugin-types": "^1.7.0",
     "vue": "^3.5.13"
   },
   "devDependencies": {

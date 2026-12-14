@@ -13,12 +13,11 @@ function setTheme(message: ThemeMessage) {
 
 penpot.ui.onMessage(async (rawMessage: RawMessage) => {
   switch (rawMessage.type) {
-    // FIX: Typing here, remove 'as' and use the correct type.
     case 'svg':
-      addSvg(rawMessage as SvgMessage)
+      addSvg(rawMessage)
       break
     case 'gif':
-      await addGif(rawMessage as GifMessage)
+      await addGif(rawMessage)
       break
   }
 })
